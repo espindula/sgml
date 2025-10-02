@@ -1,11 +1,11 @@
-# sgml
-Studies and investigations on SGML
+# XML
+Studies and investigations on XML
 
-git clone https://github.com/espindula/sgml.git
+git clone https://github.com/espindula/arena-xml.git
 
-git clone https://gitlab.com/jafesp/sgml.git
+git clone https://gitlab.com/jafesp/arena-xml.git
 
-git clone https://salsa.debian.org/jamenson/sgml.git
+git clone https://salsa.debian.org/jamenson/arena-xml.git
 
 
 Chave pix para doações: jafesp@gmail.com
