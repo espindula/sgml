@@ -34,3 +34,86 @@ Almeida Melo (<jafesp@gmail.com>).
 
 ************************************************************************
 ************************************************************************
+
+ = = = Transcrição inicia = = =
+
+
+ISO (the International Organization for Standardization) is a worldwide 
+federation of national standards bodies (ISO member bodies). The work of 
+preparing International Standards is normally carried out through ISO 
+technical committees. Each member body interested in a subject for which 
+a technical committee has been established has the right to be 
+represented on that committee. International organizations, governmental 
+and non-governmental, in liaison with ISO, also take part in the work.
+
+Draft International Standards adopted by the technical committees are 
+circulated to the member bodies for approval before their acceptance as 
+International Standards by the ISO Council. They are approved in 
+accordance with ISO procedures requiring at least 75 % approval by the 
+member bodies voting.
+
+International Standard ISO 8879 was prepared by Technical Committee 
+ISO/TC 97, Information processing systems.
+
+Users should note that all International Standards undergo revision from 
+time to time and that any reference made herein to any other 
+International Standard implies its latest edition, unless otherwise 
+stated.
+
+
+ = = = Transcrição termina = = =
+
+
+A ISO (Organização Internacional para Padronização) é uma federação 
+mundial de organismos nacionais de normalização (organismos membros da 
+ISO). O trabalho de elaboração de Normas Internacionais é normalmente 
+realizado por meio de comitês técnicos da ISO. Cada organismo membro 
+interessado em um assunto para o qual tenha sido estabelecido um comitê 
+técnico tem o direito de ser representado nesse comitê. Organizações 
+internacionais, governamentais e não governamentais, em articulação com 
+a ISO, também participam do trabalho.
+
+Os projetos de Normas Internacionais adotados pelos comitês técnicos são 
+distribuídos aos organismos membros para aprovação antes da aceitação 
+deles como Normas Internacionais pelo Conselho da ISO. Eles são 
+aprovados de acordo com os procedimentos da ISO, exigindo pelo menos 75% 
+de aprovação pelos organismos membros votantes.
+
+A Norma Internacional ISO 8879 foi elaborada pelo Comitê Técnico ISO/TC 
+97, Sistemas de Processamento de Informação.
+
+Os(As) usuários(as) deveriam observar que todas as Normas Internacionais 
+passam por revisões periódicas e que qualquer referência aqui feita a 
+qualquer outra Norma Internacional implica a edição mais recente dela, 
+salvo declaração em contrário.
+
+
+ = = = Transcrição inicia = = =
+
+
+This International Standard specifies a language for document 
+representation referred to as the "Standard Generalized Markup Language" 
+(SGML). SGML can be used for publishing in its broadest definition, 
+ranging from single medium conventional publishing to multi-media data 
+base publishing. SGML can also be used in office document processing 
+when the benefits of human readability and interchange with publishing 
+systems are required.
+
+
+ = = = Transcrição termina = = =
+
+
+Esta Norma Internacional especifica uma linguagem para representação de 
+documentos denominada "Standard Generalized Markup Language" (SGML). A 
+SGML pode ser usada para publicação na definição mais ampla dela, 
+abrangendo desde a publicação convencional em um único meio até a 
+publicação em bases de dados multimídia. A SGML também pode ser usada no 
+processamento de documentos de escritório quando os benefícios da 
+legibilidade humana e da interoperabilidade com sistemas de publicação 
+forem necessários.
+
+
+Fonte: ISO 8879:1986(en) Information processing — Text and office 
+systems — Standard Generalized Markup Language (SGML). Disponível em: 
+<https://www.iso.org/obp/ui/en/#iso:std:iso:8879:ed-1:v1:en>. Acesso em: 
+02 out. 2025.
