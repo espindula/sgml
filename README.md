@@ -117,3 +117,28 @@ Fonte: ISO 8879:1986(en) Information processing — Text and office
 systems — Standard Generalized Markup Language (SGML). Disponível em: 
 <https://www.iso.org/obp/ui/en/#iso:std:iso:8879:ed-1:v1:en>. Acesso em: 
 02 out. 2025.
+
+
+ = = = Transcrição inicia = = =
+
+
+The Extensible Markup Language (XML) is a subset of SGML that is 
+completely described in this document. Its goal is to enable generic 
+SGML to be served, received, and processed on the Web in the way that is 
+now possible with HTML. XML has been designed for ease of implementation 
+and for interoperability with both SGML and HTML.
+
+
+ = = = Transcrição termina = = =
+
+
+A Extensible Markup Language (XML) é um subconjunto da SGML que está 
+completamente descrita neste documento. O objetivo dela é o de habilitar 
+que SGML genérico seja servido, recebido e processado na Web da mesma 
+forma que agora é possível com HTML. A XML foi projetada para facilidade 
+de implementação e para interoperabilidade com SGML e HTML.
+
+
+Fonte: Extensible Markup Language (XML) 1.0 (Fifth Edition): W3C 
+Recommendation 26 November 2008. Disponível em: 
+<https://www.w3.org/TR/REC-xml/>. Acesso em: 02 out. 2025.
